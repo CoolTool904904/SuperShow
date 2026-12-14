@@ -14,11 +14,12 @@ Using the Software in any way outside of its intended purpose is a violation of 
 - Redistribute, upload, sell, rent, lease, or sublicense the Software to others without written permission from the author.
 - Remove or alter any copyright notices, branding, or license files included with the Software.
 
-4. THIRD-PARTY SOFTWARE (FFMPEG)
-This package includes an unmodified binary of FFmpeg (https://ffmpeg.org) used solely for audio processing. FFmpeg is owned by its respective authors and is governed separately by the GNU Lesser General Public License (LGPL) / GNU General Public License (GPL).
+4. THIRD-PARTY SOFTWARE (FFPLAY / FFMPEG)
+This package includes an unmodified binary of FFplay, a component of the FFmpeg project (https://ffmpeg.org), used solely for video and audio playback. FFplay and FFmpeg are owned by their respective authors and are governed separately by the GNU Lesser General Public License (LGPL) / GNU General Public License (GPL).
 
 5. TERMINATION
 Your rights under this license end automatically if you violate any of these terms. Upon termination, you must stop using the Software and delete all copies in your possession.
 
 6. NO WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT ANY WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE FOR ANY DAMAGES, DATA LOSS, OR ISSUES ARISING FROM USING OR BEING UNABLE TO USE THE SOFTWARE.
+
