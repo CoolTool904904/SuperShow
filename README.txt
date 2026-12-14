@@ -5,8 +5,8 @@ SUPERSHOW — CHRONOLOGICAL MEDIA SLIDESHOW FOR WINDOWS
 OVERVIEW
 SuperShow scans a master folder (and every subfolder inside it),
 reads each file's creation/capture date metadata, and plays your
-photos, video audio clips, and music in chronological order from
-oldest to newest.
+photos, videos, and music in chronological order from oldest to
+newest.
 
 --------------------------------------------------------------------
 INSTALLATION & QUICK START
@@ -22,7 +22,7 @@ INSTALLATION & QUICK START
 KEYBOARD CONTROLS
 --------------------------------------------------------------------
 [O]           Open / Choose a different Master Media Folder
-[Space]       Pause or Resume the slideshow & audio
+[Space]       Pause or Resume the slideshow, video, & audio
 [Right Arrow] Skip to the next item
 [Left Arrow]  Go back to the previous item
 [F11]         Toggle borderless Fullscreen mode
@@ -31,9 +31,9 @@ KEYBOARD CONTROLS
 --------------------------------------------------------------------
 SUPPORTED FILE FORMATS
 --------------------------------------------------------------------
-- Photos:      .JPG, .JPEG, .PNG, .BMP (auto-rotates phone photos)
-- Video Audio: .MOV, .MP4, .AVI, .MKV, .WMV (plays audio track)
-- Audio:       .MP3, .WAV, .M4A
+- Photos: .JPG, .JPEG, .PNG, .BMP (auto-rotates phone photos)
+- Videos: .MOV, .MP4, .AVI, .MKV, .WMV (full video & audio)
+- Audio:  .MP3, .WAV, .M4A
 
 --------------------------------------------------------------------
 NOTES & REQUIREMENTS
@@ -42,10 +42,11 @@ NOTES & REQUIREMENTS
 - Screen Sleep: Windows sleep/screensaver is automatically paused
   while the slideshow is actively playing.
 - Do NOT remove or move any files from the SuperShow installation
-  directory, as bundled components (FFmpeg) are required to play
-  audio from video files (.MOV, .MP4, etc.).
+  directory, as bundled components (FFplay / FFmpeg) are required
+  to play video files (.MOV, .MP4, etc.).
 - To uninstall, open Windows Settings -> Apps -> Installed apps,
   find SuperShow, and click Uninstall.
 
 By installing or running SuperShow, you agree to the terms in
 License.txt.
+
