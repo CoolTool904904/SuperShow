@@ -1,2 +1,2 @@
-1.2
-https://github.com/CoolTool904904/SuperShow/releases/tag/Stable
+1.3
+https://github.com/CoolTool904904/SuperShow/releases/tag/New
