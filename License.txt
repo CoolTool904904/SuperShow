@@ -1,0 +1,24 @@
+END USER LICENSE AGREEMENT (EULA) — SUPERSHOW
+Copyright (c) 2026 XRK Digital Dynamics LLC. All Rights Reserved.
+
+1. ACCEPTANCE OF TERMS
+By downloading, installing, or running SuperShow ("the Software"), you agree to follow this End User License Agreement. If you do not agree, delete all copies of the Software immediately.
+
+2. PERMITTED USE ONLY
+You are granted a free, non-exclusive, non-transferable license to run the unmodified SuperShow executable (.exe) strictly for its intended purpose: viewing and playing personal media slideshows on a Windows computer.
+
+3. STRICT RESTRICTIONS (WHAT IS NOT ALLOWED)
+Using the Software in any way outside of its intended purpose is a violation of this license. Specifically, you may NOT:
+- Modify, patch, alter, or create derivative works from the Software.
+- Reverse-engineer, decompile, disassemble, or attempt to extract source code or assets from the executable.
+- Redistribute, upload, sell, rent, lease, or sublicense the Software to others without written permission from the author.
+- Remove or alter any copyright notices, branding, or license files included with the Software.
+
+4. THIRD-PARTY SOFTWARE (FFMPEG)
+This package includes an unmodified binary of FFmpeg (https://ffmpeg.org) used solely for audio processing. FFmpeg is owned by its respective authors and is governed separately by the GNU Lesser General Public License (LGPL) / GNU General Public License (GPL).
+
+5. TERMINATION
+Your rights under this license end automatically if you violate any of these terms. Upon termination, you must stop using the Software and delete all copies in your possession.
+
+6. NO WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT ANY WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE FOR ANY DAMAGES, DATA LOSS, OR ISSUES ARISING FROM USING OR BEING UNABLE TO USE THE SOFTWARE.
