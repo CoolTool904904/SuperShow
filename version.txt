@@ -1,3 +1,2 @@
-version=2.2
-url=https://github.com/CoolTool904904/SuperShow/releases/download/Vanta_2.2/SuperShow-Setup.exe
-
+version=2.3
+url=https://github.com/CoolTool904904/SuperShow/releases/download/Vanta_2.3/SuperShow-Setup.exe
