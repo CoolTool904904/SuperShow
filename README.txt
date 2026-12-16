@@ -1,4 +1,4 @@
-SuperShow
+SuperShow (Closed Source, but free to download)
 Your memories, on the big screen.
 
 SuperShow is a Windows slideshow application designed to turn years of photos, videos, and music into a chronological viewing experience.
