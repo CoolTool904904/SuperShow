@@ -1,231 +1,78 @@
 ====================================================================
-SUPERSHOW v2.2 — CHRONOLOGICAL MEDIA SLIDESHOW FOR WINDOWS
+SUPERSHOW v3.1.1 BETA - CHRONOLOGICAL MEDIA SLIDESHOW FOR WINDOWS
 ====================================================================
 
 OVERVIEW
---------------------------------------------------------------------
-SuperShow transforms your photo, video, and music collection into a
-beautiful chronological slideshow experience.
+SuperShow scans a selected master folder and its subfolders, sorts
+photos and videos by capture/encoded date when available, and falls
+back to each file's last-write time. Audio files are collected into a
+separate background-music playlist.
 
-Simply select a Master Media Folder and SuperShow automatically
-scans all subfolders, sorts your media by capture date, and plays
-everything from oldest to newest. Background music, smooth photo
-transitions, fullscreen playback, and live guest uploads make it
-perfect for family gatherings, celebrations, memorials, graduations,
-weddings, and digital photo displays.
-
---------------------------------------------------------------------
-NEW IN VERSION 2.2
---------------------------------------------------------------------
-✓ Continuous Background Music Mode
-✓ Smooth 400ms Photo Crossfade Transitions
-✓ Jump to Year Menu
-✓ Shuffle & Reverse Sort Modes
-✓ Adjustable Slide Duration
-✓ Overlay Visibility Toggle
-✓ Live Guest Upload Captions
-✓ Automatic Folder Memory
-✓ Built-in Updater Hotkey
-✓ Improved Updater & Installation Experience
-
---------------------------------------------------------------------
 INSTALLATION & QUICK START
---------------------------------------------------------------------
 1. Run the SuperShow installer and follow the on-screen prompts.
-
-   NOTE:
-   Windows Defender SmartScreen may display a warning because
-   SuperShow is independently distributed.
-
-   Click:
-   "More info" → "Run anyway"
-
 2. Launch SuperShow from your Desktop shortcut or Start Menu.
+3. On the main screen, select Choose Media Folder (or press [O]).
+   SuperShow does not remember the selected folder between launches.
+4. Supported media is scanned and chronological playback begins.
 
-3. Select your Master Media Folder when prompted.
+CONTROLS
+Use the Tools dropdown at the top of the window to access the controls.
+Keyboard shortcuts remain available:
+[O]           Select a Master Media Folder
+[Space]       Pause or resume playback
+[Right Arrow] Next item
+[Left Arrow]  Previous item
+[B]           Toggle background music
+[G]           Jump to a year
+[R]           Toggle reverse chronological order
+[S]           Toggle shuffle mode
+[+] / [-]     Change photo duration by one second
+[I]           Show or hide seasonal lights and overlays
+[W]           Toggle Party Mode uploads
+[U]           Check the published version and open Releases if newer
+[F11]         Toggle fullscreen
+[Esc]         Exit SuperShow
 
-4. SuperShow will automatically:
-   - Scan all subfolders
-   - Sort media chronologically
-   - Begin slideshow playback
-   - Start background music (if audio files are found)
+PLAYBACK DISPLAY
+- The bottom information strip shows the media's extracted date and
+  its position in the scanned photo/video playlist (current / total).
+- Photos are displayed slightly inset with high-quality scaling and
+  phone-photo orientation correction. Changes use a smooth left-to-right
+  wipe.
+- The slideshow count covers photos and videos; audio is tracked
+  separately as background music.
 
-5. On future launches, SuperShow automatically remembers and loads
-   your last selected Master Media Folder.
-
---------------------------------------------------------------------
-KEYBOARD CONTROLS
---------------------------------------------------------------------
-[O] Open / Select Master Media Folder
-
-[Space]
-Pause or Resume slideshow playback
-
-[Left Arrow]
-Previous item
-
-[Right Arrow]
-Next item
-
-[B]
-Toggle Background Music Mode
-
-[G]
-Jump directly to a specific year
-
-[R]
-Toggle Reverse Chronological Order
-
-[S]
-Toggle Shuffle Mode
-
-[+]
-Increase slide duration by 1 second
-
-[-]
-Decrease slide duration by 1 second
-
-[I]
-Show / Hide overlays and on-screen information
-
-[W]
-Toggle Party Mode mobile uploads
-
-[U]
-Launch SuperShow Updater
-
-[F11]
-Toggle Fullscreen Mode
-
-[Esc]
-Exit SuperShow
-
---------------------------------------------------------------------
 PARTY MODE
---------------------------------------------------------------------
-Party Mode allows guests on the same Wi-Fi network to upload photos,
-videos, and optional captions directly to the slideshow from their
-mobile devices.
+1. Press [W] to start the local upload server.
+2. Scan the displayed QR code from a device on the same Wi-Fi network.
+3. Upload supported photos or videos, optionally with a caption.
+4. New media is queued after the currently displayed item. Uploads are
+   stored in a SuperShow_PartyUploads folder in the selected master
+   folder.
 
-To start Party Mode:
-
-1. Press [W]
-2. Scan the QR code displayed on-screen
-3. Upload media from any phone, tablet, or computer
-4. Uploaded items are automatically inserted into the slideshow
-
-Optional guest captions can be displayed alongside uploaded media.
-
---------------------------------------------------------------------
 SUPPORTED FILE FORMATS
---------------------------------------------------------------------
-Photos
-- .JPG
-- .JPEG
-- .PNG
-- .BMP
-- .HEIC
-- .HEIF
-- .WEBP
-- .GIF
+Photos: .JPG, .JPEG, .PNG, .BMP, .HEIC, .HEIF, .WEBP, .GIF
+Videos: .MP4, .MOV, .AVI, .MKV, .WMV
+Audio:  .MP3, .WAV, .M4A
+HEIC, HEIF, and WEBP photos are converted through bundled FFmpeg.
 
-Videos
-- .MP4
-- .MOV
-- .AVI
-- .MKV
-- .WMV
+UPDATES
+Press [U] to compare the installed executable version with the
+published version.txt file. When a newer version is available,
+SuperShow opens the GitHub Releases page. Download and installation
+are completed from the release page.
 
-Audio
-- .MP3
-- .WAV
-- .M4A
+SYSTEM REQUIREMENTS & NOTES
+- Windows 10 or Windows 11 (64-bit).
+- Network access is needed for update checks and Party Mode uploads.
+- FFmpeg and FFplay are bundled components required for image
+  conversion and video playback. Do not remove them from the install
+  directory.
+- Screen sleep is prevented while the slideshow is playing.
+- To uninstall, open Windows Settings > Apps > Installed apps, find
+  SuperShow, and select Uninstall.
 
---------------------------------------------------------------------
-FEATURES
---------------------------------------------------------------------
-Chronological Playback
-- Sorts media by capture date when available
-- Falls back to file timestamps when metadata is unavailable
-
-Background Music
-- Automatically builds a music playlist from supported audio files
-- Continues during photo playback
-- Automatically pauses during videos
-- Resumes when videos finish
-
-Photo Enhancements
-- Smooth crossfade transitions
-- Automatic phone photo orientation correction
-- High-quality scaling
-
-Video Playback
-- Embedded FFplay video playback
-- Full audio support
-- Automatic return to slideshow after playback
-
-Smart Folder Memory
-- Remembers your last selected Master Media Folder
-- Automatically restores it on startup
-
-Built-In Updates
-- Press [U] at any time to launch SuperShow Updater
-- Automatically downloads and installs new releases
-
---------------------------------------------------------------------
-SYSTEM REQUIREMENTS
---------------------------------------------------------------------
-Operating System
-- Windows 10 (64-bit)
-- Windows 11 (64-bit)
-
-Recommended
-- 4 GB RAM or greater
-- 1280×720 display or larger
-- SSD storage for best performance
-
-Network (Optional)
-- Required only for Party Mode uploads
-- Guests must be on the same local network
-
---------------------------------------------------------------------
-IMPORTANT NOTES
---------------------------------------------------------------------
-• Windows display sleep and screensavers are automatically prevented
-  while SuperShow is actively playing.
-
-• Do not remove files from the SuperShow installation directory.
-
-• FFmpeg and FFplay are bundled components required for video
-  playback and image conversion support.
-
-• HEIC, HEIF, and WEBP images may be converted automatically for
-  compatible display.
-
-• Party Mode uploads are stored inside your Master Media Folder.
-
---------------------------------------------------------------------
-UNINSTALLING
---------------------------------------------------------------------
-Open:
-
-Windows Settings
-→ Apps
-→ Installed Apps
-
-Locate:
-
-SuperShow
-
-Then click:
-
-Uninstall
-
---------------------------------------------------------------------
 LICENSE
---------------------------------------------------------------------
-By installing or using SuperShow, you agree to the terms outlined in
+By installing or running SuperShow, you agree to the terms in
 License.txt.
 
-Thank you for using SuperShow!
-====================================================================
