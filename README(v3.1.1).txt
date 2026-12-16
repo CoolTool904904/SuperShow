@@ -63,10 +63,6 @@ then launches the installer after safely closing and relaunches the app.
 If no direct installer URL is published, SuperShow offers to open the
 GitHub Releases page instead.
 
-The metadata accepts a version=3.2.0.0 line and an optional
-url=https://.../SuperShow-Setup.exe line. The URL must point directly to
-an HTTPS .exe installer.
-
 SYSTEM REQUIREMENTS & NOTES
 - Windows 10 or Windows 11 (64-bit).
 - Network access is needed for update checks and Party Mode uploads.
