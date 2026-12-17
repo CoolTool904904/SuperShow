@@ -1,4 +1,4 @@
-/* UpdaterX.hpp is dual licensed under GNU GPL v3.0 and under SuperShow's closed source license for implementation in SuperShow projects
+/* UpdaterX is a open source tool used to make updating you .exe very easy, Furthermore UpdaterX.hpp is dual licensed under GNU GPL v3.0 and under SuperShow's closed source license for implementation in SuperShow projects
 The SuperShow closed source license is ONLY applicable for implementation in SuperShow by XRK Digital Dynamics LLC.
 For Everybody but XRK GNU GPL v3.0 is the applicable license */
 
